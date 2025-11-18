@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Spell Generator</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="magic.css">
+</head>
+<body>
+
+<header>
+    <h1>Sinister Spells</h1>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="hero.html">Home</a></li>
+            <li><a href="index.html">Workshop</a></li>
+        </ul>
+    </nav>
+    <button id="showSpellbook">Show Spellbook</button>
+</header>
+
+<section class="controls">
+    <button id="generateButton">Create Your Spell</button>
+    <button id="resetButton">Empty Cauldron</button>
+</section>
+
+<section id="spellArea">Your Spell Will Appear Here...</section>
+
+<section id="ingredients">
+    <h2>Choose Your Ingredients (max 3)</h2>
+       <div class="ingredient-grid">
+        <div class="ingredient-card" data-name="Dragon Scale">
+            <img src="https://imglink.io/i/3880b544-c155-4de8-bad0-40f3524adc1c.png" alt="Dragon Scale">
+            <h3>Dragon Scale</h3>
+            <p class="ingredient-desc">A tough scale from a dragon, brimming with draconic energy</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Phoenix Feather">
+            <img src="https://i.postimg.cc/Zn3TDC9j/Phoenix-Feather.png" alt="Phoenix Feather">
+            <h3>Phoenix Feather</h3>
+            <p class="ingredient-desc">A fiery feather that can revive or ignite magic.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Unicorn Horn">
+            <img src="https://i.postimg.cc/zvpdNkRH/Unicorn-Horn.png" alt="Unicorn Horn">
+            <h3>Unicorn Horn</h3>
+            <p class="ingredient-desc">A horn that purifies and heals.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Bio Toxin">
+            <img src="https://i.postimg.cc/B6PL4ZLB/Bio-Toxin.png" alt="Bio Toxin">
+            <h3>Bio Toxin</h3>
+            <p class="ingredient-desc">A dangerous organic poison extracted from magical creatures.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Black Pearl">
+            <img src="https://i.postimg.cc/fLYz8VSg/Black-Pearl.png" alt="Black Pearl">
+            <h3>Black Pearl</h3>
+            <p class="ingredient-desc">A rare pearl that radiates shadowy energy.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Corrupted Nodule">
+            <img src="https://i.postimg.cc/bvQWMkLs/Corrupted-Nodule.png" alt="Corrupted Nodule">
+            <h3>Corrupted Nodule</h3>
+            <p class="ingredient-desc">A dark, twisted crystal infused with malevolent power.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Crystal">
+            <img src="https://i.postimg.cc/jqkgMMKh/Crystal.png" alt="Crystal">
+            <h3>Crystal</h3>
+            <p class="ingredient-desc">A clear, pure crystal used to amplify magical spells</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Crystal Talon">
+            <img src="https://i.postimg.cc/VvDdFJ3z/Crystal-Talon.png" alt="Crystal Talon">
+            <h3>Crystal Talon</h3>
+            <p class="ingredient-desc">A sharp, rainbow-hued talon that channels elemental magic.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Griffin Talon">
+            <img src="https://i.postimg.cc/VkMzfS4K/Griffin-Talon.png" alt="Griffin Talon">
+            <h3>Griffin Talon</h3>
+            <p class="ingredient-desc">A claw from a griffin, prized for strength and protection spells.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Human Cortex">
+            <img src="https://i.postimg.cc/pVzNnNKD/Human-Cortex.png" alt="Human Cortex">
+            <h3>Human Cortex</h3>
+            <p class="ingredient-desc">A fragment of human brain used in mind-altering rituals</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Leech Blood">
+            <img src="https://imglink.io/i/4c8709b5-7a3f-455b-94c0-f46af60181a6.png" alt="Leech Blood">
+            <h3>Leech Blood</h3>
+            <p class="ingredient-desc">Thick, dark blood with regenerative and binding properties.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Spider Venom">
+            <img src="https://imglink.io/i/767ceb48-57dd-45fc-a8a4-b37b208c9237.png" alt="Spider Venom">
+            <h3>Spider Venom</h3>
+            <p class="ingredient-desc">A potent venom that induces paralysis or hallucinatory effects.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Shark Tooth">
+            <img src="https://imglink.io/i/e254271c-a372-417c-8827-e1082e3f101c.png" alt="Shark Tooth">
+            <h3>Shark Tooth</h3>
+            <p class="ingredient-desc">A sharp tooth that strengthens offensive magic and curses.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Troll Tusk">
+            <img src="https://imglink.io/i/730cc157-ebf0-4fc4-80e7-7a692c918878.png" alt="Troll Tusk">
+            <h3>Troll Tusk</h3>
+            <p class="ingredient-desc">A jagged tusk that enhances durability or brute force spells.</p>
+            <button>Add to Cauldron</button>
+        </div>
+        <div class="ingredient-card" data-name="Vampire Heart">
+            <img src="https://imglink.io/i/0ad77989-7759-4aa6-920e-8ca2dca2a98a.png" alt="Vampire Heart">
+            <h3>Vampire Heart</h3>
+            <p class="ingredient-desc">A pulsating heart used to fuel dark life-draining spells.</p>
+            <button>Add to Cauldron</button>
+        </div>
+    </div>
+</section>
+
+<!-- Spellbook popup -->
+<div id="spellbookPopup">
+    <div class="popup-content">
+        <h2>📜 Spellbook</h2>
+        <ul id="spellBookList"></ul>
+        <button id="closeSpellbook">Close</button>
+    </div>
+</div>
+
+<script src="magic.js"></script>
+</body>
+</html>

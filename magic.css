@@ -1,0 +1,117 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b0014;
+    color: #e3ffe7;
+    margin: 0;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'UnifrakturCook', cursive;
+    font-size: 3rem;
+    color: #c200ff;
+    text-shadow: 0 0 10px #9d00ff;
+}
+
+.nav-links { list-style: none; padding: 0; }
+.nav-links li { display: inline; margin: 0 10px; }
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #9d00ff;
+    color: #fff;
+}
+
+button:hover {
+    background: #00ff6a;
+    color: #120014;
+    box-shadow: 0 0 12px #00ff6a, 0 0 24px #9d00ff;
+    transition: 0.2s;
+}
+
+#spellArea {
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    background: #15001d;
+    border: 2px solid #9d00ff;
+    border-radius: 10px;
+    font-family: 'UnifrakturCook', cursive;
+    font-size: 1.5rem;
+    min-height: 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+#ingredients { margin: 20px; }
+
+.ingredient-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.ingredient-card {
+    background: #1b001f;
+    padding: 10px;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.ingredient-card:hover {
+    box-shadow: 0 0 15px #9d00ff;
+    transform: scale(1.05);
+}
+
+.ingredient-card img {
+    width: 100px;
+    height: 100px;
+}
+
+#spellbookPopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#spellbookPopup.active { display: flex; }
+
+.popup-content {
+    background: #1b001f;
+    padding: 50px;
+    border-radius: 15px;
+    width: 450px;
+    color: #fff;
+    font-family: 'UnifrakturCook', cursive;
+}
+
+/* Sparkles */
+.sparkle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: yellow;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: sparkleAnim 1s ease-out forwards;
+}
+
+@keyframes sparkleAnim {
+    0% { opacity: 1; transform: translateY(0) scale(1); }
+    50% { opacity: 0.8; transform: translateY(-10px) scale(1.5); }
+    100% { opacity: 0; transform: translateY(-20px) scale(0); }
+}
